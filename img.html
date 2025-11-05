@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>image insert learn</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+             .previous{
+padding: 15px;
+border-radius: 10px;
+background-color: mediumseagreen;
+border-style: none;
+color: white;
+font-size: large;
+        }
+        #Next{
+padding: 15px;
+border-radius: 10px;
+background-color: mediumseagreen;
+float: right;
+border-style: none;
+color: white;
+font-size: large;
+        }
+        .example{
+            background-color: lightgrey;
+            padding: 10px;;
+        }
+        .pra{
+            background-color: white;
+            border-left: 5px;
+            border-left-style: solid;
+            border-left-color: mediumseagreen;
+            padding: 5px;
+        }
+       div button{
+         padding: 10px;
+border-radius: 10px;
+background-color: mediumseagreen;
+border-style: none;
+color: white;
+font-size: large;
+       }
+        .continer{
+                margin-left: 300px;
+        }
+      #horizontal{
+        background-color: mediumseagreen;
+        margin-top: 0px;
+        padding: 0;
+        position: fixed;
+      }
+div li{
+  float: left;
+  
+}
+div li a{
+display: block;
+color: white;
+text-align: center;
+padding: 14px 16px;
+text-decoration: none;
+}
+div li a:hover{
+    background-color: lightgray;
+}
+.fas.fa-home{
+    color: blue;
+    font-size: 24px;
+    margin-right: 5px;
+}
+        </style>
+    </head>
+    <body>
+        <iframe src="frame demo.html" title="menu for learn" style="background-color: lightgrey;width: 20%;border: none;height: 100%;position:fixed;margin: 0px;"></iframe>
+         <ul type="none" id="horizontal">
+      <div class="horizontal">
+      <li><a src="">HTML</a></li>
+      <li><a src="">CSS</a></li>
+      <li><a src="">JAVASCRIPT</a></li>
+      <li><a src="">SQL</a></li>
+      <li><a src="">PYTHON</a></li>
+      <li><a src="">PHP</a></li>
+      <li><a src="">BOOTSTRAP</a></li>
+      <li><a src="">HOW TO</a></li>
+      <li><a src="">W3.CSS</a></li>
+      <li><a src="">JAVA</a></li>
+      <li><a src="">JQUERY</a></li>
+      </div>
+    </ul><br />
+    <div class="continer">
+        <h1 style="margin-left: 15px;">HTML images</h1>
+<button class="previous">&lt; previous</button><button id="Next">Next &gt;</button>
+    <hr/>
+    <p>Images can improve the design and the appearance of a web page.</p>
+    <hr/><br />
+    <img src="img_girl.jpg" alt="Girl in a jacket" style="width: 250px;height:250px;">
+    <img src="C:/Users/hp/Downloads/pic_trulli.JPG" alt="Itgalian Trulli" style="width: 250px;height: 250px;">
+    <img src="img_chania.jpg" alt="Flowers in china"style="width: 250px;height:250px;">
+    <p>If a browser cannot find an image, it will display the value of the <mark style="background-color: lightgrey;padding: 1px;">alt</mark> attribute:</p>
+    <div class="example">
+        <h1>Example</h1>
+        <div class="pra">
+            <p>&lt;img src="wrongname.gif" alt="Flowers in Chania"&gt;</p>
+        </div><br />
+        <button>try it yourself &gt;&gt;</button>
+    </div>
+    <p style="background-color:lightgreen;padding: 15px;"><b>Tip:</b>b A screen reader is a software program that reads the HTML code, and allows the user to "listen" to the content. Screen readers are useful for people who are visually impaired or learning disabled.</p>
+    <b>The image below html 1st web page for w3 school click the image for more information.</b>
+    <a href="lab2.html">
+        <img src="w3 school 1st webpage.png" alt="w3 school 1st web page writen by biruk abate" style="width: 250px;height: 250px;float: right;margin-right: 500px;">
+    </a><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br /><br />
+    <h1 style="margin-left: 15px;">HTML images</h1>
+    <button class="previous">&lt; previous</button><button id="Next">Next &gt;</button>
+    <hr />
+    <p>With HTML image maps, you can create clickable areas on an image.</p>
+    <hr />
+    <h1 style="margin-left: 10px;">Image Maps</h1>
+    <P style="font-size: large;">The HTML <mark style="background-color: lightgray;padding: 1px;">&lt;map&gt;</mark> tag defines an image map. An image map is an image with clickable areas. The areas are defined with one or more <mark style="background-color: lightgray;padding: 1px;">&lt;area&gt;</mark> tags.<br />
+
+Try to click on the computer, phone, or the cup of coffee in the image below:</P>
+<img src="workplace.jpg" alt="workplace" usemap="#lernarea" width="400px" height="379">
+<map name="lernarea">
+    <area shape="rect" coords="34,44,270,350" alt="Computer" href="computer.html"  onclick="computer() target="_blank">
+    <area shape="rect" coords="290,172,333,250" alt="cellphone" href="phone.html" onclick="phone()" target="_blank">
+    <area shape="circle" coords="337,300,44" alt="coffee on  cup" href="coffe.html" onclick="coffe()" target="_blank">
+</map>
+<p>this is about image back ground use for pharagraph <br /> so we can use an image back ground<be /> for html page or paragraph back ground </p>
+</div>
+<script>
+function computer(){
+    alert(" you click computer do you know about computer?");
+}
+function phone(){
+    alert("you click the cell phone what is the model of your cell phone?")
+}
+function coffe(){
+    prompt("you click coffe do you want to drink coffe?")
+}
+</script>
+    </body>
+</html>

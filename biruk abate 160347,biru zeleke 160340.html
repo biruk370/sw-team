@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>form learn material</title>
+    </head>
+    <body>
+        <form  action="welcom.php" method="post" target="_self">
+            <fieldset>
+                <legend>Student informaton</legend>
+            First Name:<input type="text" name="first_name" size="10" maxlength="8" required><br />
+            Last Name:<input type="text" name="last_name" size="10" maxlenth="8" required><br />
+            User_Id:<input type="text" name="user_id" size="15" maxlength="10" required><br />
+            <label for="email">Email</label>
+            <input type="email" name="email" required><br />
+           Password:<input type="password" name="password" size="20" maxlength="15" required><br />
+           phone_no:<input type="tel" required><br />
+           <input type="submit">
+           </fieldset>
+            Description:<br />
+            <textarea rows="5" cols="50" name="Description" placeholder="please type here your comment"></textarea><br />
+            <b>whcich subject is easy for you:</b><br />
+            <input type="checkbox" name="math" value="on">maths
+            <input type="checkbox" name="physics" value="off">physics<br />
+            <input type="checkbox" name="english" value="on">English
+            <input type="checkbox" name="C++" value="on">C++<br />
+            <input type="checkbox" name="Java" value="on"> Java
+            <input type="checkbox" name="python" value="on">python<br />
+            <input type="checkbox" name="javasccript" value="yes">javasccript
+            <input type="checkbox" name="HTML" value="on">HTML<br />
+            <input type="checkbox" name="css" value="on" checked>css
+            <input type="checkbox" name="c#" value="on">C# <br />
+            <b>whcich language is best for you</b><br />
+            <input type="radio" name="language" value="on" checked>HTML
+            <input type="radio" name="language" value="on" >javasccript
+            <input type="radio" name="language" value="on"> CSS <br />
+            <b>what are you year</b> <br />
+            <select name="dropdown" multiple>
+                <option value="Remediale">Remedial</option>
+                <option value="freshman(1st year)">freshman(1<sup>st</sup> year)</option>
+                <option value="2nd year" selected>
+                    2<sup>nd</sup>year
+                </option>
+                <option value="3rd year"> 3<sup>rd</sup>year</option>
+                <option value="4th year"> 4<sup>th</sup>year</option>
+                <option value="5th year"> 5<sup>th</sup>year</option> <br />
+            </select><br />
+            <b>what is your department:<input list="department"></b>
+            <datalist id="department">
+                <option value="Software Enginering" selected>Software Enginering</option>
+                <option value="Computer Scice">Computer Scince</option>
+                <option value="information Technoloy">information Technology</option>
+            </datalist><br /> <br />
+            <b>please insert your image</b>
+            <input type="file" name="fileupload" accept="image/*"><br /> <br />
+            <b>please insert your document</b>
+            <input type="file" name="fileupload" accept="pdf/*">
+            <input type="submit" name="submit" value="submit"/>
+            <input type="Reset" name="reset" value="Reset"/>
+            <input type="button" name="ok" value="Ok"/>
+        </form>
+    </body>
+</html>
